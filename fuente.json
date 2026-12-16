@@ -1,0 +1,11 @@
+{
+  "name": "Mi Fuente Local",
+  "downloads": [
+    {
+      "title": "Watch Dogs 2 - Respaldo",
+      "uris": ["https://ejemplo.com/tu-archivo-propio"],
+      "uploadDate": "2026-12-16T00:00:00.000Z",
+      "fileSize": "40 GB"
+    }
+  ]
+}
